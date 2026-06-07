@@ -1,0 +1,6 @@
+SpeechRecognition
+nltk
+customtkinter
+matplotlib
+pandas
+pyaudio
